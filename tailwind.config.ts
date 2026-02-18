@@ -70,11 +70,7 @@ export default {
         display: ["Space Grotesk", "sans-serif"],
         body: ["Outfit", "sans-serif"],
       },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
-      },
+
       keyframes: {
         "accordion-down": {
           from: { height: "0" },
@@ -220,6 +216,9 @@ export default {
       },
       // Organic Border Radius
       borderRadius: {
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
         'xl2': '1rem',
         'xl3': '1.5rem',
         'xl4': '2rem',

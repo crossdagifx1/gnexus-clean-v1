@@ -19,7 +19,7 @@ export default defineConfig(({ mode }) => ({
         secure: false,
       },
       '/api.php': {
-        target: 'https://gnexuset.com',
+        target: process.env.VITE_API_PROXY_TARGET || 'https://gnexuset.com',
         changeOrigin: true,
         secure: false,
       },
